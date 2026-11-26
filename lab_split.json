@@ -1,0 +1,58 @@
+{
+  "columns":[
+    "id",
+    "name",
+    "department",
+    "skills",
+    "location"
+  ],
+  "index":[
+    0,
+    1,
+    2
+  ],
+  "data":[
+    [
+      1,
+      "Ivan Petrov",
+      "IT",
+      [
+        "Python",
+        "SQL",
+        "Docker"
+      ],
+      {
+        "city":"Moscow",
+        "office":"North"
+      }
+    ],
+    [
+      2,
+      "Anna Smirnova",
+      "Analytics",
+      [
+        "Pandas",
+        "SQL",
+        "Tableau"
+      ],
+      {
+        "city":"Saint Petersburg",
+        "office":"Center"
+      }
+    ],
+    [
+      3,
+      "Pavel Ivanov",
+      "IT",
+      [
+        "Kotlin",
+        "Flutter",
+        "Git"
+      ],
+      {
+        "city":"Kazan",
+        "office":"South"
+      }
+    ]
+  ]
+}

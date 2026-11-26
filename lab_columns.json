@@ -1,0 +1,48 @@
+{
+  "id":{
+    "0":1,
+    "1":2,
+    "2":3
+  },
+  "name":{
+    "0":"Ivan Petrov",
+    "1":"Anna Smirnova",
+    "2":"Pavel Ivanov"
+  },
+  "department":{
+    "0":"IT",
+    "1":"Analytics",
+    "2":"IT"
+  },
+  "skills":{
+    "0":[
+      "Python",
+      "SQL",
+      "Docker"
+    ],
+    "1":[
+      "Pandas",
+      "SQL",
+      "Tableau"
+    ],
+    "2":[
+      "Kotlin",
+      "Flutter",
+      "Git"
+    ]
+  },
+  "location":{
+    "0":{
+      "city":"Moscow",
+      "office":"North"
+    },
+    "1":{
+      "city":"Saint Petersburg",
+      "office":"Center"
+    },
+    "2":{
+      "city":"Kazan",
+      "office":"South"
+    }
+  }
+}

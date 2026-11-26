@@ -1,0 +1,44 @@
+{
+  "0":{
+    "id":1,
+    "name":"Ivan Petrov",
+    "department":"IT",
+    "skills":[
+      "Python",
+      "SQL",
+      "Docker"
+    ],
+    "location":{
+      "city":"Moscow",
+      "office":"North"
+    }
+  },
+  "1":{
+    "id":2,
+    "name":"Anna Smirnova",
+    "department":"Analytics",
+    "skills":[
+      "Pandas",
+      "SQL",
+      "Tableau"
+    ],
+    "location":{
+      "city":"Saint Petersburg",
+      "office":"Center"
+    }
+  },
+  "2":{
+    "id":3,
+    "name":"Pavel Ivanov",
+    "department":"IT",
+    "skills":[
+      "Kotlin",
+      "Flutter",
+      "Git"
+    ],
+    "location":{
+      "city":"Kazan",
+      "office":"South"
+    }
+  }
+}

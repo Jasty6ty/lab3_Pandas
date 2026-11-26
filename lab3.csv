@@ -1,0 +1,16 @@
+id,name,age,salary,department,hiredate,is_active
+1,Ivan Petrov,51,80902.97,Operations,2018-01-01,True
+2,Maria Sokolova,40,139825.26,Finance,2018-01-01,True
+3,Maria Sokolova,25,51487.11,Sales,2018-01-01,True
+4,Pavel Ivanov,53,188973.61,Operations,2018-01-01,True
+5,Pavel Ivanov,38,153699.59,HR,2018-01-02,True
+6,Elena Petrova,40,176455.79,Sales,2018-01-02,True
+7,Ivan Petrov,34,103814.67,Operations,2018-01-02,True
+8,Maria Sokolova,27,214725.64,Sales,2018-01-02,True
+9,Anna Smirnova,57,200761.8,IT,2018-01-03,True
+10,Ivan Petrov,51,180109.03,HR,2018-01-03,True
+11,Pavel Ivanov,45,75034.97,Finance,2018-01-03,True
+12,Elena Petrova,36,124009.78,IT,2018-01-03,True
+13,Maria Sokolova,52,47884.68,HR,2018-01-04,True
+14,Maria Sokolova,41,67772.11,IT,2018-01-04,True
+15,Maria Sokolova,37,162948.81,Finance,2018-01-04,True
